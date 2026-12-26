@@ -1,0 +1,7 @@
+{
+  "name": "shubham-creator-tools",
+  "owner": { "name": "Shubham Garg" },
+  "plugins": [
+    { "name": "nykaa-affiliate-automation", "source": "./", "description": "Affiliate links and Shopping tags for YouTube product videos." }
+  ]
+}

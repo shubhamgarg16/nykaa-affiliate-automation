@@ -1,0 +1,10 @@
+{
+  "portal": "https://affiliate.nykaa.com",
+  "portal_name": "Nykaa Affiliate Program (NAP)",
+  "affiliate_domains": ["nykaa.onelink.me", "nyk0.page.link", "bitli.in", "wishlink.com", "amzn.to", "fkrt.it"],
+  "fallback_links": {"home": "", "sale": ""},
+  "disclosure": "Affiliate links below: I may earn a small commission at no extra cost to you.",
+  "header": "🛍️ SHOP THE PRODUCTS",
+  "oos_note": "(out of stock right now, link opens similar picks)",
+  "portal_steps": "Record the exact link-generator clicks here on first use."
+}

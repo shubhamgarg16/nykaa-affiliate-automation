@@ -1,0 +1,68 @@
+# One brand per line. Aliases after "=" (lowercase match). Indian beauty + fragrance, Nykaa-listed.
+Nykaa = nykaa cosmetics, nykaa naturals, nykaa skinrx, nykaa wanderlust
+Kay Beauty = kaybeauty, kay by katrina
+MOI by Nykaa = moi
+Maybelline = maybelline new york
+L'Oreal Paris = loreal, l'oreal, l’oreal
+Lakme = lakmé
+Sugar Cosmetics = sugar
+Mamaearth
+The Derma Co = dermaco, the dermaco, derma co
+Minimalist
+Plum = plum goodness, plum bodylovin
+Dot & Key = dot and key
+Swiss Beauty
+Insight Cosmetics = insight
+Mars Cosmetics = mars
+Faces Canada
+Lakme
+Huda Beauty = huda
+Rare Beauty
+Smashbox
+Morphe
+Revolution = makeup revolution
+Sheglam
+Etude = etude house
+Bath & Body Works = bath and body works, b&bw, bbw
+Victoria's Secret = victoria secret, victorias secret, victoria’s secret
+Zara
+Fraganote
+Ombre Bliss
+FAE Beauty = fae
+Sol de Janeiro = cheirosa
+Bblunt
+Himalaya
+Vaseline
+Ayuga
+Perfora
+Wearified
+Flossy Cosmetics = flossy
+Mrucha Beauty = mrucha
+Zany Beauty = zany
+Iba = iba cosmetics
+Praush Beauty = praush
+Purplle
+Cuffs n Lashes = cuffs n lashes, cuffs & lashes
+Wet n Wild = wet n wild
+Thrive
+Cetaphil
+Neutrogena
+Bioderma
+Lotus Herbals
+Biotique
+Re'equil = reequil
+Foxtale
+Pilgrim
+Deconstruct
+Aqualogica
+Hyphen
+Swiss Beauty
+Renee = renee cosmetics
+Blue Heaven
+Elle 18
+Colorbar
+Myglamm
+Secret Temptation
+Dove
+Tresemme = tresemmé
+Loreal Professionnel

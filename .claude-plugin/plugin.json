@@ -1,0 +1,7 @@
+{
+  "name": "nykaa-affiliate-automation",
+  "version": "0.1.0",
+  "description": "Find the products in a YouTube video, create Nykaa affiliate links with stock fallbacks, rebuild the description, and plan YouTube Shopping tags.",
+  "author": { "name": "Shubham Garg", "url": "https://github.com/shubhamgarg16" },
+  "license": "MIT"
+}
